@@ -2,17 +2,13 @@
 <p align="center"><img src="https://img.shields.io/github/license/Water-Melon/Melang" /></p>
 
 # Purpose
-One purpose to develop Medge is to verify the usability of the scripting language Melang. And the other purpose is to implement such an HTTP server that will be like a hybrid of openresty and PHP.
-
-It integrates the request processing in scripting language and server implementation in C into one program. And for each request, it has a completely isolated script running environment.
+Implement a web server that can use Melon expression module to develop something. It's a little bit like Lua+Nginx.
 
 # Features
 
-- Processing request in scripting language
+- Processing request in a lightweight script.
 
 - Isolated script running environment
-
-- An infinite loop will not cause the program to block other request processing
 
 # Limitations
 
